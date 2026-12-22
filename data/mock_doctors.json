@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Ananya Sharma",
+    "specialization": "Cardiologist",
+    "available": true
+  },
+  {
+    "id": 2,
+    "name": "Dr. Rahul Das",
+    "specialization": "Dermatologist",
+    "available": true
+  },
+  {
+    "id": 3,
+    "name": "Dr. Priya Singh",
+    "specialization": "General Physician",
+    "available": true
+  }
+]
