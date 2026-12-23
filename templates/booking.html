@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Book Appointment | HealthCare{% endblock %}
+{% block content %}
+<section class="page-heading"><p class="eyebrow">BOOKING · STEP 1 OF 3</p><h1>Choose your appointment time</h1><p>Selected doctor: <strong>{{ doctor.name }}</strong> · {{ doctor.specialization }}</p></section>
+<div class="progress"><span class="active">1. Select time</span><span>2. Review</span><span>3. Confirm</span></div>
+<form class="form-card booking-card" method="post">
+  <label>Appointment date<input type="date" name="appointment_date" min="{{ min_date }}" required></label>
+  <label>Available time (30-minute slots)<select name="appointment_time" required><option value="">Select a time</option>{% for time in ["09:00 AM","09:30 AM","10:00 AM","10:30 AM","11:00 AM","11:30 AM","12:00 PM","12:30 PM","01:00 PM","01:30 PM","02:00 PM","02:30 PM","03:00 PM","03:30 PM","04:00 PM","04:30 PM"] %}<option value="{{ time }}">{{ time }}</option>{% endfor %}</select></label>
+  <div class="notice">Clinic hours for this prototype: 9:00 AM – 5:00 PM. Appointment slots are 30 minutes.</div>
+  <button class="full-button" type="submit">Continue to confirmation</button>
+</form>
+{% endblock %}

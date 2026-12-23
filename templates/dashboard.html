@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}Dashboard | HealthCare{% endblock %}
+{% block content %}
+<section class="page-heading"><p class="eyebrow">PATIENT AREA</p><h1>Your dashboard</h1><p>View and manage your booked appointments.</p></section>
+<div class="dashboard-top"><div><h2>Hello, {{ current_user }}</h2><p>Here is your appointment overview.</p></div><a class="button-link" href="/doctors">Book a new appointment</a></div>
+<section class="appointments"><h2>My appointments</h2>
+{% if appointments %}{% for appointment in appointments %}<article class="appointment-card"><div><span class="status">{{ appointment.status }}</span><h3>{{ appointment.doctor_name }}</h3><p>{{ appointment.specialization }}</p><p><strong>{{ appointment.appointment_date }}</strong> at <strong>{{ appointment.appointment_time }}</strong></p></div><form method="post" action="{{ url_for('cancel_appointment', appointment_id=appointment.id) }}" onsubmit="return confirm('Cancel this appointment?')"><button class="secondary-button" type="submit">Cancel</button></form></article>{% endfor %}
+{% else %}<div class="empty-state"><h3>No appointments yet</h3><p>Your confirmed bookings will appear here.</p><a class="text-link" href="/doctors">Find a doctor →</a></div>{% endif %}
+</section>
+{% endblock %}

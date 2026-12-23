@@ -1,0 +1,8 @@
+[
+  {"id": 1, "name": "Dr. Ananya Sharma", "specialization": "Cardiologist"},
+  {"id": 2, "name": "Dr. Rahul Das", "specialization": "Dermatologist"},
+  {"id": 3, "name": "Dr. Priya Singh", "specialization": "General Physician"},
+  {"id": 4, "name": "Dr. Arjun Patel", "specialization": "Orthopedic"},
+  {"id": 5, "name": "Dr. Meera Nair", "specialization": "Pediatrician"},
+  {"id": 6, "name": "Dr. Kabir Mohanty", "specialization": "ENT Specialist"}
+]

@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block title %}Doctors | HealthCare{% endblock %}
+{% block content %}
+<section class="page-heading"><p class="eyebrow">OUR SPECIALISTS</p><h1>Find a doctor</h1><p>Browse the directory and choose a doctor for your consultation.</p></section>
+<form class="directory-search" action="/doctors" method="get"><input type="search" name="search" value="{{ search }}" placeholder="Doctor name or specialization" aria-label="Search doctors"><button type="submit">Search</button><a class="clear-link" href="/doctors">Clear</a></form>
+{% if doctors %}<section class="doctor-grid">{% for doctor in doctors %}<article class="doctor-card"><div class="doctor-avatar">{{ doctor.name[4]|upper }}</div><div class="doctor-info"><p class="specialty">{{ doctor.specialization }}</p><h2>{{ doctor.name }}</h2><p>{{ doctor.qualification }} · {{ doctor.experience }} experience</p><p class="doctor-description">{{ doctor.description }}</p><a class="button-link" href="{{ url_for('book', doctor_id=doctor.id) }}">Book appointment</a></div></article>{% endfor %}</section>
+{% else %}<div class="empty-state"><h2>No doctors found</h2><p>Try another name or specialization.</p></div>{% endif %}
+{% endblock %}

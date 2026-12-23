@@ -1,0 +1,5 @@
+{% extends "base.html" %}
+{% block title %}Booking Confirmed | HealthCare{% endblock %}
+{% block content %}
+<section class="success-card"><div class="success-mark">✓</div><p class="eyebrow">BOOKING COMPLETE</p><h1>Appointment confirmed!</h1><p>Your appointment has been saved successfully.</p><div class="appointment-summary"><p><strong>Doctor:</strong> {{ doctor.name }}</p><p><strong>Specialization:</strong> {{ doctor.specialization }}</p><p><strong>Date:</strong> {{ appointment_date }}</p><p><strong>Time:</strong> {{ appointment_time }}</p></div><a class="button-link" href="/dashboard">Go to dashboard</a></section>
+{% endblock %}

@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% block title %}Sign Up | HealthCare{% endblock %}
+{% block content %}
+<section class="auth-layout"><div class="auth-intro"><p class="eyebrow">GET STARTED</p><h1>Create your patient account.</h1><p>Sign up to book and keep track of appointments.</p></div>
+<form class="form-card" method="post"><h2>Sign Up</h2><label>Full name<input type="text" name="name" required autocomplete="name"></label><label>Email address<input type="email" name="email" required autocomplete="email"></label><label>Password<input type="password" name="password" minlength="6" required autocomplete="new-password"><small>Use at least 6 characters.</small></label><button class="full-button" type="submit">Create Account</button><p class="form-note">Already registered? <a href="/login">Login</a></p></form></section>
+{% endblock %}
